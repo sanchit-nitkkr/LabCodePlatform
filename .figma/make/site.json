@@ -1,0 +1,10 @@
+{
+  "description": "A coding lab platform for teachers to manage assessments and track student progress, while students solve problems, review feedback, and build coding skills.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
